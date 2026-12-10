@@ -37,9 +37,15 @@ Raciocínio RAG: llama-3.3-70b-versatile
 Para evitar erros de permissão de administrador ou conflitos de bibliotecas no Windows (comum em redes acadêmicas e corporativas), este projeto deve ser executado utilizando um Ambiente Virtual (venv).
 
 1. Configurando a Chave de API
-Abra o arquivo fastlog_texto.py.
+Copie `.env.example` para `.env` e preencha sua chave gerada na Groq:
 
-Substitua a string "SUA_CHAVE_GSK_AQUI" na variável API_KEY pela sua chave gerada na Groq.
+```powershell
+Copy-Item .env.example .env
+```
+
+```env
+GROQ_API_KEY=sua_chave_groq_aqui
+```
 
 2. Configuração do Ambiente e Dependências
 Abra o terminal (PowerShell ou CMD) dentro da pasta do projeto e execute os comandos abaixo na ordem:
@@ -59,7 +65,7 @@ PowerShell
 C) Instale as bibliotecas:
 PowerShell
 
-pip install streamlit pandas requests gTTS
+pip install -r requirements.txt
 
 3. Executando o Sistema
 Com o ambiente ativado, inicie a aplicação utilizando o prefixo seguro do Python:
